@@ -7,11 +7,11 @@ A [Notion](https://www.notion.so) plugin for [Wox launcher](https://github.com/W
 
 ## Features
 
-| Query | What happens |
-| --- | --- |
-| `nt` | Your most recently edited pages |
-| `nt <term>` | Search pages and databases shared with your integration |
-| `nt add <text>` | Create a page titled `<text>` in your capture database |
+| Query           | What happens                                            |
+| --------------- | ------------------------------------------------------- |
+| `nt`            | Your most recently edited pages                         |
+| `nt <term>`     | Search pages and databases shared with your integration |
+| `nt add <text>` | Create a page titled `<text>` in your capture database  |
 
 Every page result offers three actions: open in the Notion desktop app (with browser fallback), open in the browser, and copy the page link. The default open target is configurable.
 
@@ -32,7 +32,7 @@ gh attestation verify wox-notion-plugin.wox --repo lmgarret/wox-notion-plugin
 
 ## Setup
 
-The plugin talks to Notion through an *internal integration* — a personal API token scoped to the pages you choose:
+The plugin talks to Notion through an _internal integration_ — a personal API token scoped to the pages you choose:
 
 1. Open [app.notion.com/developers/tokens](https://app.notion.com/developers/tokens) and create a new internal integration for your workspace. `Read content` and `Insert content` capabilities are enough.
 2. Copy the integration secret.
