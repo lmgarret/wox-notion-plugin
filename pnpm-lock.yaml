@@ -12,8 +12,8 @@ importers:
   .:
     dependencies:
       '@notionhq/client':
-        specifier: ^5.32.0
-        version: 5.32.0
+        specifier: ^5.34.0
+        version: 5.34.0
       '@wox-launcher/wox-plugin':
         specifier: ^0.0.152
         version: 0.0.152
@@ -424,8 +424,8 @@ packages:
       '@emnapi/core': ^1.7.1
       '@emnapi/runtime': ^1.7.1
 
-  '@notionhq/client@5.32.0':
-    resolution: {integrity: sha512-LyZvKSiynL3Kh8d3iBaRkrvZc7hnYoMHSi53av4tKprLX89tCKdfvnvKsX4Vc+Lu2GyecBqMU0m7LEr6gLlMCA==}
+  '@notionhq/client@5.34.0':
+    resolution: {integrity: sha512-kNDZ6QAW13Lh0i44O5HKA4IqJR78zt/aQy/hf+8qlkPyeiHqVdEiLyxLbeyycCONZYH7swNxqDx8h7xwtToNaQ==}
     engines: {node: '>=22'}
 
   '@oxc-project/types@0.139.0':
@@ -1833,7 +1833,7 @@ snapshots:
       '@tybys/wasm-util': 0.10.5
     optional: true
 
-  '@notionhq/client@5.32.0': {}
+  '@notionhq/client@5.34.0': {}
 
   '@oxc-project/types@0.139.0': {}
 
