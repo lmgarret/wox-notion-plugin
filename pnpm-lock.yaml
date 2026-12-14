@@ -15,8 +15,8 @@ importers:
         specifier: ^5.34.0
         version: 5.34.0
       '@wox-launcher/wox-plugin':
-        specifier: ^0.0.152
-        version: 0.0.152
+        specifier: ^0.0.154
+        version: 0.0.154
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.6.10
@@ -526,8 +526,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@rolldown/pluginutils@1.1.1':
-    resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
+  '@rolldown/pluginutils@1.1.2':
+    resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
 
   '@rollup/rollup-android-arm-eabi@4.62.2':
     resolution: {integrity: sha512-6o7ZLZK+BeenkZCFNDXqpbjw9bD6nuWonvS/lwQJp7NoVVxm6p3qE7qQ5jGuBjiFsgvqjD8mZAU5oWxTmbOeOg==}
@@ -855,8 +855,8 @@ packages:
   '@vitest/utils@4.1.11':
     resolution: {integrity: sha512-zTCVGpyFsGWBhllOyKlTw/vnr6D9qxsfSDyfbyZmTyjHw5N/VuvzHpHoQjm2ZJzn4RJgx5w4r7V0er69CmLgPQ==}
 
-  '@wox-launcher/wox-plugin@0.0.152':
-    resolution: {integrity: sha512-iT5DXJlMmAOpMoIE685SfGYDvxBza57DTD19WHZCyk/4eHV1IB40odYAUJYWTuzZYv+5PJyHWPKU4SrzxAO9lg==}
+  '@wox-launcher/wox-plugin@0.0.154':
+    resolution: {integrity: sha512-3y7ny1Us8LCK2jW9u0/D5NELOrGFrU63fFDEzOfFxp5K/il1EBCLUzqwmcqK7XGXrmn3iRLRP1wQOPkvq+YO+w==}
 
   acorn@8.17.0:
     resolution: {integrity: sha512-xRQbDb9BnwDafYNn6Vwl839DYVjqXYb1XVGtWAZ1kcDc6iwAL4hg3B1dZlRiuENFeO2H53gFG3in621AdERVAg==}
@@ -1886,7 +1886,7 @@ snapshots:
   '@rolldown/binding-win32-x64-msvc@1.1.8':
     optional: true
 
-  '@rolldown/pluginutils@1.1.1': {}
+  '@rolldown/pluginutils@1.1.2': {}
 
   '@rollup/rollup-android-arm-eabi@4.62.2':
     optional: true
@@ -2108,7 +2108,7 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.1.0
 
-  '@wox-launcher/wox-plugin@0.0.152': {}
+  '@wox-launcher/wox-plugin@0.0.154': {}
 
   acorn@8.17.0: {}
 
@@ -2462,7 +2462,7 @@ snapshots:
   rolldown@1.1.8:
     dependencies:
       '@oxc-project/types': 0.139.0
-      '@rolldown/pluginutils': 1.1.1
+      '@rolldown/pluginutils': 1.1.2
     optionalDependencies:
       '@rolldown/binding-android-arm64': 1.1.8
       '@rolldown/binding-darwin-arm64': 1.1.8
