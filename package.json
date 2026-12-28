@@ -44,7 +44,7 @@
   },
   "dependencies": {
     "@notionhq/client": "^5.35.2",
-    "@wox-launcher/wox-plugin": "^0.0.160"
+    "@wox-launcher/wox-plugin": "^0.0.164"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
